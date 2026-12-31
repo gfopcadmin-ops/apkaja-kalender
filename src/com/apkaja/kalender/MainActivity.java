@@ -598,7 +598,7 @@ public class MainActivity extends Activity {
             int k = key(yy, m0, dd);
             boolean isH = LIBUR.containsKey(k) || CUTI.containsKey(k);
             boolean off = isH || it.get(Calendar.DAY_OF_WEEK) == 1 || it.get(Calendar.DAY_OF_WEEK) == 7;
-            int cur = yy * 10000 + m0 * 100 + dd;
+            int cur = key(yy, m0, dd);
             if (off) {
                 if (start < 0) { start = cur; count = 0; cntL = 0; }
                 count++;
